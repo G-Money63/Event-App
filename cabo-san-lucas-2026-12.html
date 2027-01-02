@@ -1,21 +1,21 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Cabo San Lucas</title><meta name="claude:search" content="Shareable trip itinerary with a tab for each day plus an outline, flights and hotels. Navy and gold travel app style, made for phones.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1f3561;--gold:#c39a4a;--cream:#faf6ef;--ink:#1f3561;--mut:#5b6472}
+:root{--navy:#1f3561;--gold:#c39a4a;--goldt:#8a6428;--cream:#faf6ef;--ink:#1f3561;--mut:#5b6472}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Montserrat,-apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-header{background:var(--navy);color:#fff;text-align:center;padding:calc(28px + env(safe-area-inset-top)) 20px 28px}
-.k{font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:600}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(52px,16vw,76px);line-height:1;margin:12px 0 10px;letter-spacing:-.01em}h1 em{font-style:normal;color:var(--gold)}
-.who{font-size:13px;letter-spacing:.18em;opacity:.8}.rule{width:44px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+header{background:#fff;color:var(--navy);text-align:center;padding:calc(30px + env(safe-area-inset-top)) 20px 30px;border-bottom:1px solid #e8e1d3;position:relative}header::after{content:"";position:absolute;inset:calc(10px + env(safe-area-inset-top)) 10px 10px;border:2px solid var(--navy);border-radius:14px;pointer-events:none}header::before{content:"";position:absolute;inset:calc(15px + env(safe-area-inset-top)) 15px 15px;border:1px solid var(--gold);border-radius:10px;pointer-events:none}
+.k{font-size:13px;letter-spacing:.2em;color:var(--goldt);font-weight:600}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(52px,16vw,76px);line-height:1;margin:12px 0 10px;letter-spacing:-.01em}h1 em{font-style:normal;color:var(--navy)}
+.who{font-size:14px;letter-spacing:.18em;color:var(--navy);font-weight:500}.rule{width:44px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
 nav{position:sticky;top:0;z-index:5;background:#fff;display:flex;overflow-x:auto;scrollbar-width:none;box-shadow:0 1px 0 rgba(31,53,97,.08)}nav::-webkit-scrollbar{display:none}
 .tab{all:unset;cursor:pointer;flex:none;padding:16px 18px 13px;font-size:15px;font-weight:600;color:#8b93a1;border-bottom:3px solid transparent;white-space:nowrap}
 .tab[aria-selected=true]{color:var(--navy);border-bottom-color:var(--gold)}.tab:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
 main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
-.dayhd{background:var(--navy);color:#fff;border-radius:16px;padding:18px 20px;display:flex;gap:16px;align-items:center;margin-bottom:16px}.dic{font-size:30px}
-.dk{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:600}.dt{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.2;margin-top:2px}
+.dayhd{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px var(--gold);border-radius:16px;padding:18px 20px;display:flex;gap:16px;align-items:center;margin-bottom:16px}.dic{font-size:30px}
+.dk{font-size:13px;letter-spacing:.18em;color:var(--goldt);font-weight:600}.dt{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.2;margin-top:2px}
 .card{background:#fff;border-radius:16px;border-left:4px solid var(--gold);padding:16px 18px;display:flex;gap:14px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
 .ic{font-size:24px;line-height:1.2;flex:none;width:30px;text-align:center}.cb{min-width:0}
-.tm{font-size:15px;font-weight:600;color:var(--gold);letter-spacing:.04em}.ti{font-size:17px;font-weight:600;color:var(--navy);margin-top:2px;line-height:1.35}
+.tm{font-size:15px;font-weight:600;color:var(--goldt);letter-spacing:.04em}.ti{font-size:17px;font-weight:600;color:var(--navy);margin-top:2px;line-height:1.35}
 .de{font-size:15px;color:var(--mut);margin-top:4px;line-height:1.5}
 .bc{font-size:15px;font-weight:600;color:var(--navy);margin-top:6px;overflow-wrap:anywhere}
 .tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8a5a00;background:#fdf0d5;border-radius:999px;padding:3px 9px;vertical-align:middle;margin-top:4px}
