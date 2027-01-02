@@ -62,4 +62,8 @@ document.querySelectorAll(".about").forEach(a=>a.addEventListener("click",e=>{e.
 const KEY="trip-pack-"+S;let P={};try{P=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 function pc(){document.querySelectorAll(".pks").forEach(h=>{const w=h.nextElementSibling,b=[...w.querySelectorAll("input")];h.querySelector(".pkc").textContent=b.filter(x=>x.checked).length+" of "+b.length+" packed"})}
 document.querySelectorAll(".ck input").forEach(c=>{c.checked=!!P[c.dataset.k];c.addEventListener("change",()=>{P[c.dataset.k]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){};pc()})});pc();
-</script></body></html>
+</script><script>/* Always show the newest build: a reload can come from the phone's saved copy, so check the live page and jump to it if it is newer. */
+(function(){try{var rx=/Updated [^<]*? · (v[\d.]+)\s*<\/footer>/,m=function(t){var r=rx.exec(t);return r&&r[1]},cur=m(document.documentElement.outerHTML);if(!cur||!window.fetch)return;
+fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(t){var n=m(t);if(!n||n===cur)return;var u=new URL(location.href);if(u.searchParams.get("v")===n)return;u.searchParams.set("v",n);location.replace(u.toString())}).catch(function(){})}catch(e){}})();
+</script>
+</body></html>
